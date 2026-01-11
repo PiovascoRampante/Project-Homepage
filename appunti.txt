@@ -1,0 +1,38 @@
+-approccio mobile first.
+
+-stabilire le media query
+		mobile phone→ <500px
+		tablets→ 500px>width > 1000px
+		desktop→ >1000px	
+-usare tag accessibili
+
+
+
+
+-header:
+  -card immagine  (position relative?)
+    -titolo immagine  -mobile e desktop è sulla parte bassa dell'immagine
+                      -tablet è nella parte in alto a destra e fuoriesce
+  -card testo
+    - titolo sopra il paragrafo,al centro
+    - mobile card non ha ombra da card 
+
+-main: 
+  -le card dei project disposte con flexbox;
+  -card a hanno dimensioni fisse
+  -titolo sezione main è centrato solo nella versione mobile;nelle altre è a inizio rigo
+
+  -fare card in html una ad una vs farle in js(aggiuntee modifiche rapide su tutte card)
+    funzione crea card,prende come argomento un object
+
+
+
+
+-footer:
+  -composta da 2 sezioni,gestite con flexbox
+  -versione mobile dimensioni fanno andare a capo la seconda sezione con immagine;
+    nelle altre sono una a fianco all'altra
+
+
+
+    

@@ -1,1 +1,63 @@
-body {background-color: brown;}
+.social-nav ul {
+	list-style: none;
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	gap: 15px;
+	padding: 0px;
+}
+
+svg.icon {
+	width: 30px;
+}
+body h1 {
+	text-align: center;
+}
+
+.projectCard {
+	background-color: aquamarine;
+}
+
+.titleRow {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+}
+
+svg.small-icon {
+	width: 20px;
+	height: 20px;
+}
+
+.card-project-container {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+
+
+header figure {
+	width: 300px;
+}
+
+header figure img {
+  width: 100%;
+  height: auto;
+}
+
+/* tablet */
+@media (min-width: 500px) and (max-width: 1000px) {
+	header figure  {
+		width: 800px;
+	}
+}
+
+/* desktop */
+@media (min-width: 1000px) {
+	header figure  {
+		width: 120px;
+	}
+}
