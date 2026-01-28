@@ -34,7 +34,7 @@ function cardBuilder(arr) {
 		//title
 		const title = document.createElement("h2");
 		titleRow.appendChild(title);
-		title.textContent =`${obj.name}`;
+		title.textContent = `${obj.name}`;
 		//linkgit a svg use
 		const a = document.createElement("a");
 		a.setAttribute("href", `${obj.githubLink}`);
@@ -45,7 +45,7 @@ function cardBuilder(arr) {
 		const svg = document.createElementNS(svgNS, "svg");
 		svg.classList.add("small-icon");
 		a.appendChild(svg);
-		const use = document.createElementNS(svgNS,"use");
+		const use = document.createElementNS(svgNS, "use");
 		use.setAttribute("href", "#icon-github");
 		svg.appendChild(use)
 		//linkgit a svg use
@@ -58,12 +58,12 @@ function cardBuilder(arr) {
 		const svg2 = document.createElementNS(svgNS, "svg");
 		svg2.classList.add("small-icon");
 		a2.appendChild(svg2);
-		const use2 = document.createElementNS(svgNS,"use");
+		const use2 = document.createElementNS(svgNS, "use");
 		use2.setAttribute("href", "#icon-externalLink");
 		svg2.appendChild(use2)
 		//description
 		const p = document.createElement("p");
-		p.textContent =`${obj.description}`;
+		p.textContent = `${obj.description}`;
 		divCont.appendChild(p)
 	});
 }
@@ -80,6 +80,13 @@ const prjctCollection = [
 	},
 	{
 		name: "2 completamente a caso",
+		description: "bhe che dire niente di piu niente di meno",
+		screenshot: "sceen path",
+		liveLink: "",
+		githubLink: "",
+	},
+	{
+		name: "3 completamente a caso",
 		description: "bhe che dire niente di piu niente di meno",
 		screenshot: "sceen path",
 		liveLink: "",

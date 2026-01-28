@@ -1,3 +1,16 @@
+/*  */
+
+body {
+	display: flex;
+	justify-content: center;
+	margin: 0px;
+}
+
+.container {
+	/* max-width: 400px;
+	width: 90%; */
+}
+
 .social-nav ul {
 	list-style: none;
 	display: flex;
@@ -9,7 +22,9 @@
 
 svg.icon {
 	width: 30px;
+	height: 30px;
 }
+
 body h1 {
 	text-align: center;
 }
@@ -35,29 +50,154 @@ svg.small-icon {
 	display: flex;
 	flex-direction: row;
 	flex-wrap: wrap;
+	justify-content: center;
 	gap: 20px;
+	padding: 20px;
 }
 
-
 header figure {
-	width: 300px;
+	position: relative;
+	margin: 0;
+	text-align: center;
 }
 
 header figure img {
-  width: 100%;
-  height: auto;
+	width: 300px;
+}
+
+header figcaption {
+	position: absolute;
+	width: 100%;
+	bottom: 5px;
+	font-size: 48px;
+	color: white;
+	text-shadow: 1px 1px 5px black;
+}
+
+footer {
+	background-color: #495779;
+}
+
+.footer-inner {
+	display: flex;
+	flex-direction: column-reverse;
+}
+
+footer address ul {
+	list-style: none;
+	padding: 0;
+}
+
+footer address a {
+	color: rgb(255, 255, 255);
+}
+
+footer nav ul {
+	margin: 0;
+}
+
+footer section {
+	padding: 20px;
+	color: rgb(255, 255, 255);
+}
+
+footer section h1 {
+	text-align: center;
+	margin: 0px;
+}
+
+footer picture {
+	text-align: center;
+}
+
+footer img {
+	width: 300px;
 }
 
 /* tablet */
 @media (min-width: 500px) and (max-width: 1000px) {
-	header figure  {
-		width: 800px;
+
+	.container {
+		/* min-width: 500px;
+		max-width: 1000px; */
+	}
+
+	header .social-nav ul {
+		justify-content: end;
+	}
+
+	footer .social-nav ul {
+		justify-content: start;
+	}
+
+	footer section h3 {
+		text-align: start;
+	}
+
+	header figcaption {
+		top: 10px;
+	}
+
+	.footer-inner {
+		flex-direction: row-reverse;
+		justify-content: center;
+		padding: 20px 0px;
 	}
 }
 
 /* desktop */
 @media (min-width: 1000px) {
-	header figure  {
-		width: 120px;
+	.container {
+		/* min-width: 1000px;
+		max-width: 1400px; */
 	}
+
+	.header-inner {
+		display: flex;
+		align-items: center;
+	}
+
+	header h1 {
+		text-align: start;
+	}
+
+	.header-card {
+		box-shadow: 5px 5px 20px 0px #00000060;
+		padding: 0px 20px;
+		;
+	}
+
+	header img {
+		box-shadow: 5px 5px 20px 0px #00000060;
+
+	}
+
+
+	header .social-nav ul {
+		justify-content: end;
+	}
+
+	header figcaption {
+		text-align: start;
+		bottom: 10px;
+	}
+
+	.footer-inner {
+		flex-direction: row-reverse;
+		justify-content: center;
+		padding: 20px 0px;
+	}
+
+	footer .social-nav ul {
+		justify-content: start;
+	}
+
+	footer section h3 {
+		text-align: start;
+	}
+
+
 }
+
+
+/*  */
