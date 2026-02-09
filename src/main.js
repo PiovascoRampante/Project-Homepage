@@ -1,5 +1,9 @@
 import "./style.css";
 
+import imgBattleship from "./icon/preview-battleship.png";
+
+
+
 function cardBuilder(arr) {
 	const cpcontainer = document.querySelector(".card-project-container");
 
@@ -18,9 +22,13 @@ function cardBuilder(arr) {
 		const cardDiv = document.createElement("div");
 		cpcontainer.appendChild(cardDiv);
 		cardDiv.classList.add("projectCard")
+		//card container-img
+		const containerImg = document.createElement("div")
+		containerImg.classList.add("container-img")
+		cardDiv.appendChild(containerImg)
 		//card img
 		const cardImg = document.createElement("img");
-		cardDiv.appendChild(cardImg);
+		containerImg.appendChild(cardImg);
 		cardImg.setAttribute("src", `${obj.screenshot}`);
 		cardImg.setAttribute("alt", `a screenshot of ${obj.name} project`);
 		//divCont
@@ -72,25 +80,25 @@ function cardBuilder(arr) {
 
 const prjctCollection = [
 	{
-		name: "completamente a caso",
-		description: "bhe che dire niente di piu niente di meno",
-		screenshot: "sceen path",
-		liveLink: "",
-		githubLink: "",
+		name: "Battleship",
+		description: "Battleship game builded with html, css, js, blood, sugar, sex, magic",
+		screenshot: imgBattleship,
+		liveLink: "http://piovascorampante.github.io/Project-Battleship",
+		githubLink: "https://github.com/PiovascoRampante/Project-Battleship",
 	},
 	{
-		name: "2 completamente a caso",
-		description: "bhe che dire niente di piu niente di meno",
-		screenshot: "sceen path",
-		liveLink: "",
-		githubLink: "",
+		name: "Battleship",
+		description: "Battleship game builded with html, css, js, blood, sugar, sex, magic",
+		screenshot: imgBattleship,
+		liveLink: "http://piovascorampante.github.io/Project-Battleship",
+		githubLink: "https://github.com/PiovascoRampante/Project-Battleship",
 	},
 	{
-		name: "3 completamente a caso",
-		description: "bhe che dire niente di piu niente di meno",
-		screenshot: "sceen path",
-		liveLink: "",
-		githubLink: "",
+		name: "Battleship",
+		description: "Battleship game builded with html, css, js, blood, sugar, sex, magic",
+		screenshot: imgBattleship,
+		liveLink: "http://piovascorampante.github.io/Project-Battleship",
+		githubLink: "https://github.com/PiovascoRampante/Project-Battleship",
 	},
 ];
 
